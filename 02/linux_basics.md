@@ -1,3 +1,4 @@
+```
 cd 02
 ls
 touch linux_basics.txt
@@ -112,3 +113,4 @@ kill -16912
 kill -16912
 kill 16912
 ps
+```
