@@ -1,0 +1,4 @@
+FROM alpine
+ARG BUILD_VERSION=1.0
+ENV GREETING="Hello" LOG_LEVEL=info
+CMD echo "$GREETING, log level: $LOG_LEVEL"
