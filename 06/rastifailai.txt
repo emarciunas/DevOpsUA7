@@ -1,0 +1,8 @@
+/home/marciunase/DevOpsUA7/01/README.md
+/home/marciunase/DevOpsUA7/04/Readme.md
+/home/marciunase/DevOpsUA7/05/Readme.md
+/home/marciunase/DevOpsUA7/06/README.md
+/home/marciunase/homework/01/.git/README.md
+/home/marciunase/homework/01/README.md
+/home/marciunase/homework/04/Readme.md
+/home/marciunase/homework/05/Readme.md
